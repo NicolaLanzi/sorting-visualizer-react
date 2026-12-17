@@ -1,0 +1,147 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Anteprima Sorting Visualizer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="bar2" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#fde047"/></linearGradient>
+    <linearGradient id="bar3" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#f43f5e"/><stop offset="100%" stop-color="#fb7185"/></linearGradient>
+    <linearGradient id="bar4" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#d946ef"/></linearGradient>
+    <linearGradient id="bar5" x1="0" y1="1" x2="0" y2="0"><stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#4ade80"/></linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <!-- subtle grid -->
+  <g stroke="#94a3b8" stroke-opacity="0.06">
+    <path d="M0 80 H1200 M0 140 H1200 M0 200 H1200 M0 260 H1200 M0 320 H1200 M0 380 H1200 M0 440 H1200 M0 500 H1200 M0 560 H1200 M0 620 H1200"/>
+    <path d="M60 0 V700 M120 0 V700 M180 0 V700 M240 0 V700 M300 0 V700 M360 0 V700 M420 0 V700 M480 0 V700 M540 0 V700 M600 0 V700 M660 0 V700 M720 0 V700 M780 0 V700 M840 0 V700 M900 0 V700 M960 0 V700 M1020 0 V700 M1080 0 V700 M1140 0 V700"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="92" fill="#020617" fill-opacity="0.9"/>
+  <line x1="0" y1="92" x2="1200" y2="92" stroke="#1e293b"/>
+  <rect x="40" y="24" width="40" height="40" rx="10" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4" stroke-opacity="0.4"/>
+  <path d="M52 52 l6-10 6 6 6-14 6 18" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="92" y="38" font-family="Inter, Arial, sans-serif" font-size="11" fill="#22d3ee" letter-spacing="3">IMPARA GIOCANDO</text>
+  <text x="92" y="62" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Sorting Visualizer</text>
+
+  <!-- Pills -->
+  <g font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="430" y="30" width="84" height="34" rx="17" fill="#06b6d4"/>
+    <text x="472" y="52" text-anchor="middle" fill="#082f49">Bubble</text>
+    <rect x="522" y="30" width="90" height="34" rx="17" fill="#1e293b"/>
+    <text x="567" y="52" text-anchor="middle" fill="#cbd5e1">Selection</text>
+    <rect x="620" y="30" width="88" height="34" rx="17" fill="#1e293b"/>
+    <text x="664" y="52" text-anchor="middle" fill="#cbd5e1">Insertion</text>
+    <rect x="716" y="30" width="72" height="34" rx="17" fill="#1e293b"/>
+    <text x="752" y="52" text-anchor="middle" fill="#cbd5e1">Merge</text>
+    <rect x="796" y="30" width="68" height="34" rx="17" fill="#1e293b"/>
+    <text x="830" y="52" text-anchor="middle" fill="#cbd5e1">Quick</text>
+    <rect x="872" y="30" width="60" height="34" rx="17" fill="#1e293b"/>
+    <text x="902" y="52" text-anchor="middle" fill="#cbd5e1">Heap</text>
+    <rect x="940" y="30" width="56" height="34" rx="17" fill="#1e293b"/>
+    <text x="968" y="52" text-anchor="middle" fill="#cbd5e1">Shell</text>
+    <rect x="1004" y="30" width="44" height="34" rx="17" fill="#1e293b"/>
+    <text x="1026" y="52" text-anchor="middle" fill="#cbd5e1">...</text>
+  </g>
+
+  <!-- Main card -->
+  <rect x="40" y="120" width="1120" height="390" rx="18" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" filter="url(#shadow)"/>
+  <text x="72" y="156" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8" letter-spacing="2.5">VISUALIZZAZIONE</text>
+  <text x="72" y="186" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Bubble Sort</text>
+
+  <!-- Legend -->
+  <g font-family="Inter, Arial, sans-serif" font-size="12" fill="#cbd5e1">
+    <circle cx="760" cy="170" r="5" fill="#fbbf24"/><text x="772" y="174">Confronto</text>
+    <circle cx="860" cy="170" r="5" fill="#f43f5e"/><text x="872" y="174">Scambio</text>
+    <circle cx="950" cy="170" r="5" fill="#8b5cf6"/><text x="962" y="174">Pivot</text>
+    <circle cx="1020" cy="170" r="5" fill="#10b981"/><text x="1032" y="174">Ordinato</text>
+  </g>
+
+  <!-- Chart area -->
+  <rect x="72" y="210" width="1056" height="250" rx="12" fill="#020617" stroke="#1e293b"/>
+
+  <!-- Bars -->
+  <g>
+    <!-- sorted -->
+    <rect x="100" y="390" width="34" height="50" rx="5" fill="url(#bar5)"/>
+    <rect x="142" y="365" width="34" height="75" rx="5" fill="url(#bar5)"/>
+    <rect x="184" y="345" width="34" height="95" rx="5" fill="url(#bar5)"/>
+    <rect x="226" y="325" width="34" height="115" rx="5" fill="url(#bar5)"/>
+    <!-- default -->
+    <rect x="268" y="285" width="34" height="155" rx="5" fill="url(#bar1)"/>
+    <rect x="310" y="360" width="34" height="80" rx="5" fill="url(#bar1)"/>
+    <rect x="352" y="260" width="34" height="180" rx="5" fill="url(#bar1)"/>
+    <rect x="394" y="300" width="34" height="140" rx="5" fill="url(#bar1)"/>
+    <!-- comparing -->
+    <rect x="436" y="250" width="34" height="190" rx="5" fill="url(#bar2)"/>
+    <rect x="478" y="330" width="34" height="110" rx="5" fill="url(#bar2)"/>
+    <!-- default -->
+    <rect x="520" y="275" width="34" height="165" rx="5" fill="url(#bar1)"/>
+    <rect x="562" y="240" width="34" height="200" rx="5" fill="url(#bar1)"/>
+    <!-- swapping -->
+    <rect x="604" y="350" width="34" height="90" rx="5" fill="url(#bar3)"/>
+    <rect x="646" y="290" width="34" height="150" rx="5" fill="url(#bar3)"/>
+    <!-- default/pivot -->
+    <rect x="688" y="265" width="34" height="175" rx="5" fill="url(#bar1)"/>
+    <rect x="730" y="230" width="34" height="210" rx="5" fill="url(#bar4)"/>
+    <rect x="772" y="310" width="34" height="130" rx="5" fill="url(#bar1)"/>
+    <rect x="814" y="280" width="34" height="160" rx="5" fill="url(#bar1)"/>
+    <rect x="856" y="340" width="34" height="100" rx="5" fill="url(#bar1)"/>
+    <rect x="898" y="255" width="34" height="185" rx="5" fill="url(#bar1)"/>
+    <rect x="940" y="370" width="34" height="70" rx="5" fill="url(#bar1)"/>
+    <rect x="982" y="295" width="34" height="145" rx="5" fill="url(#bar1)"/>
+    <rect x="1024" y="320" width="34" height="120" rx="5" fill="url(#bar1)"/>
+    <rect x="1066" y="270" width="34" height="170" rx="5" fill="url(#bar1)"/>
+  </g>
+
+  <!-- Explanation box -->
+  <rect x="72" y="468" width="1056" height="34" rx="8" fill="#083344" fill-opacity="0.35" stroke="#06b6d4" stroke-opacity="0.2"/>
+  <text x="90" y="490" font-family="Inter, Arial, sans-serif" font-size="13" fill="#a5f3fc">Cosa sta succedendo:</text>
+  <text x="245" y="490" font-family="Inter, Arial, sans-serif" font-size="13" fill="#e2e8f0">Confronto 48 e 27: sono fuori ordine, li scambio. L'elemento più grande continua a "risalire" verso destra.</text>
+
+  <!-- Control bar -->
+  <rect x="40" y="530" width="1120" height="130" rx="18" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" filter="url(#shadow)"/>
+  <rect x="72" y="555" width="96" height="40" rx="10" fill="#06b6d4"/>
+  <polygon points="98,567 98,583 114,575" fill="#082f49"/>
+  <text x="122" y="580" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#082f49">Play</text>
+
+  <rect x="178" y="555" width="84" height="40" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="220" y="580" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" fill="#e2e8f0">&#9664;  &#9654;</text>
+
+  <rect x="272" y="555" width="70" height="40" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="307" y="580" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#e2e8f0">Reset</text>
+
+  <rect x="352" y="555" width="110" height="40" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="407" y="580" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#e2e8f0">Nuovo array</text>
+
+  <!-- Stats -->
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="760" y="548" width="110" height="54" rx="10" fill="#020617" stroke="#1e293b"/>
+    <text x="815" y="566" text-anchor="middle" font-size="10" fill="#64748b" letter-spacing="1">CONFRONTI</text>
+    <text x="815" y="590" text-anchor="middle" font-size="20" font-weight="700" fill="#fcd34d">42</text>
+
+    <rect x="880" y="548" width="130" height="54" rx="10" fill="#020617" stroke="#1e293b"/>
+    <text x="945" y="566" text-anchor="middle" font-size="10" fill="#64748b" letter-spacing="1">SCAMBI</text>
+    <text x="945" y="590" text-anchor="middle" font-size="20" font-weight="700" fill="#fda4af">18</text>
+
+    <rect x="1020" y="548" width="110" height="54" rx="10" fill="#020617" stroke="#1e293b"/>
+    <text x="1075" y="566" text-anchor="middle" font-size="10" fill="#64748b" letter-spacing="1">STEP</text>
+    <text x="1075" y="590" text-anchor="middle" font-size="18" font-weight="700" fill="#67e8f9">24 / 120</text>
+  </g>
+
+  <!-- Progress bar -->
+  <rect x="72" y="612" width="1056" height="8" rx="4" fill="#1e293b"/>
+  <rect x="72" y="612" width="260" height="8" rx="4" fill="#06b6d4"/>
+  <rect x="260" y="612" width="72" height="8" rx="4" fill="#34d399"/>
+
+  <!-- Sliders labels -->
+  <g font-family="Inter, Arial, sans-serif" font-size="12" fill="#94a3b8">
+    <text x="72" y="648">Dimensione: 24</text>
+    <text x="300" y="648">Velocità: 2.0x</text>
+    <text x="500" y="648">Distribuzione: Casuale</text>
+  </g>
+</svg>
